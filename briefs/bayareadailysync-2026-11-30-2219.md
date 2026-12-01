@@ -1,5 +1,5 @@
 # Urban Concierge - Bay Area
-**Tuesday Dec 1 – Thursday Dec 3, 2026** · Snapshot compiled Mon Nov 30, 2026, 10:25 pm PT (Urban Concierge - Bay Area)
+**Tuesday Dec 1 – Thursday Dec 3, 2026** · Snapshot compiled Mon Nov 30, 2026, 10:19 pm PT (Urban Concierge - Bay Area)
 
 **What changed since the last brief:** Monday events dropped and the window moved to Tue Dec 1–Thu Dec 3; added Biscuits and Blues' Wed and Thu shows, ZooLights Thu and Exploratorium After Dark Thursday; GAMH has nothing listed Dec 1–3. Forecast unchanged (rain Thu 77%); Beach Hazards Statement still runs to 9 pm Wed. BART lists Yellow Line single tracking Dec 3–5; Caltrans closures unchanged.
 
@@ -76,7 +76,7 @@ Union Square: most hotels, best transit, walkable to Biscuits and Blues. SoMa/Em
 ---
 
 ## Assumptions and refresh
-- Public data only. Read Mon Nov 30, 2026, about 10:25 pm PT: NWS forecast and alerts, BART advisories, SFMTA travel updates and fares, Caltrans pages, Bay Wheels, SFO, and event/restaurant pages for the Exploratorium, SF Zoo, Biscuits and Blues, Envelop, GAMH, Nopa, Cotogna, Foreign Cinema and Rich Table. Nobody was contacted and nothing was signed up for.
+- Public data only. Read Mon Nov 30, 2026, about 10:19 pm PT: NWS forecast and alerts, BART advisories, SFMTA travel updates and fares, Caltrans pages, Bay Wheels, SFO, and event/restaurant pages for the Exploratorium, SF Zoo, Biscuits and Blues, Envelop, GAMH, Nopa, Cotogna, Foreign Cinema and Rich Table. Nobody was contacted and nothing was signed up for.
 - Window is Tue Dec 1 through Thu Dec 3. Times are Pacific standard time.
 - This is a snapshot. Urban Concierge - Bay Area refreshes it every 8 hours (6 am, 2 pm, 10 pm PT). Next refresh 6 am PT.
 
