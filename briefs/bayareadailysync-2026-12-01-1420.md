@@ -4,7 +4,7 @@
 **What changed since the last brief:** Coastal Flood Advisory extended: now up to 1.7 ft in low-lying shoreline areas, through noon Mon Dec 7 (Beach Hazards Statement still to 9 pm Wed). Thu rain now 97%; Wed night 71%. Events, BART and Caltrans items unchanged (BART, Glow, ZooLights, Biscuits and Blues re-read 2:20 pm).
 
 <!-- bads: {"alerts":["NWS: Coastal Flood Advisory until noon Mon Dec 7 (up to 1.7 ft inundation, low-lying shoreline areas).","NWS: Beach Hazards Statement until 9 pm Wed Dec 2 (sneaker waves, 15-20 ft breaking waves).","BART: Powell St. entrance at 4th and Market closed to Dec 18; Yellow Line late-night single tracking Dec 3-5; reduced BART-to-OAK service Dec 3, 5-6 am.","Caltrans: I-280 Sixth St off-ramp closed nightly to Dec 12, 9 pm-5 am; EB Bay Bridge one lane open Sun-Thu 10 pm-7 am to mid-Dec."],
-"weather":{"now":"Today sunny 63; clear tonight, low 51; Coastal Flood Advisory to noon Mon Dec 7; Beach Hazards to Wed 9 pm","days":[["Tue","63°","Mostly sunny"],["Wed","62°","Sunny"],["Thu","58°","Light rain"]],"notes":["Coastal Flood Advisory to noon Mon Dec 7 (up to 1.7 ft, low-lying shoreline areas); Beach Hazards Statement to Wed 9 pm","Light rain Thu (97%), showers and thunderstorms Thu night"]},
+"weather":{"now":"Today sunny 63; clear tonight, low 51; Coastal Flood Advisory to noon Mon Dec 7; Beach Hazards to Wed 9 pm","days":[["Tue","63°","Mostly sunny"],["Wed","62°","Sunny"],["Thu","58°","Light rain"]],"notes":["Coastal Flood Advisory to noon Mon Dec 7 (up to 1.7 ft, low-lying shoreline areas); Beach Hazards Statement to Wed 9 pm","Light rain Thu (97%), light rain Thu night (85%)"]},
 "traffic":["EB Bay Bridge (I-80): one lane open Sun-Thu 10 pm-7 am through mid-Dec (Caltrans)","I-280 Sixth St off-ramp closed nightly Nov 30-Dec 12, 9 pm-5 am (detour via King St off-ramp)","WB I-80 Bay Bridge toll plaza: right shoulder closed for King Tide flood barrier (Caltrans, Nov 23)"],
 "events":{"1":{"img":"lights"},"2":{"img":"music"},"3":{"img":"music"},"4":{"img":"music"},"5":{"img":"lights"},"6":{"img":"music"},"7":{"img":"lights"}}} -->
 
@@ -29,7 +29,7 @@
 ---
 
 ## Weather and alerts
-**NWS SF (updated Tue ~12:26 pm PT):** **This afternoon** sunny, 63 · **Tonight** clear, low 51, NW gusts to 23 mph · **Wed** sunny, high 62 · **Wed night** rain likely (71%), low 51 · **Thu** light rain (97%), high 58 · **Thu night** showers and thunderstorms, light rain (85%) · Fri chance of light rain then mostly sunny, 57.
+**NWS SF (updated Tue ~12:26 pm PT):** **This afternoon** sunny, 63 · **Tonight** clear, low 51, NW gusts to 23 mph · **Wed** sunny, high 62 · **Wed night** rain likely (71%), low 51 · **Thu** light rain (97%), high 58 · **Thu night** light rain (85%) · Fri chance of light rain then mostly sunny, 57.
 **Active (NWS alerts API, SF point):** Coastal Flood Advisory until noon Mon Dec 7 (up to 1.7 ft of inundation in low-lying shoreline areas). Beach Hazards Statement until 9 pm Wed Dec 2: sneaker waves and rip currents, breaking waves 15-20 ft; stay off jetties and rocks.
 
 ---
