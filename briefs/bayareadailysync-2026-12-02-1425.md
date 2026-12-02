@@ -22,7 +22,7 @@
 
 **5) Kevin Burt, Fri Dec 4 (and Sat Dec 5): early show 6:30 pm (doors 5:15), late show 9 pm (doors 8:30).** Biscuits and Blues, 401 Mason St. 2018 International Blues Challenge solo/duo winner; guitar and harmonica. From $33.77 incl. fees (goes up on show day). Garage $10 up to 3 hrs with ticket at 325 Mason St. https://www.biscuitsandblues.com/find-a-show/20261204-05kevinburt
 
-**6) After Dark: Rule Breakers at the Exploratorium, Thu Dec 3, 6–10 pm.** Pier 15. Page says: get out of your comfort zone, try something new, with a musical performance by sound artist Ivana Dama. Ticket price not shown on the page read; the Glow page says Glow is free with museum admission and always free for members. https://www.exploratorium.edu/after-dark
+**6) After Dark Thursday Nights at the Exploratorium, Thu Dec 3, 6-10 pm (adults 18+).** Pier 15. Weekly evening of art lounges, trivia, dance parties, experiments and performances; free for members and donors. The specific Dec 3 theme ("Rule Breakers" last run) is no longer on the page, so it is not repeated here. Ticket price not shown. https://www.exploratorium.edu/after-dark
 
 **7) Marvin Gaye – What's Going On + Selected Works (listening session), Thu Dec 3, 7 pm and 9 pm** (doors 6:30 and 8:30 pm, 18+). Upmixed quadraphonic mix on Envelop SF's 32 speakers, plus selections from "You're the Man." 900 Marin St. Price not shown on the page read. https://envelop.us/event/ESF20261203-marvin-gaye-listen
 
@@ -82,7 +82,7 @@ Union Square: most hotels, best transit, walkable to Biscuits and Blues. SoMa/Em
 ---
 
 ## Assumptions and refresh
-- Public data only. Read Wed Dec 2, 2026, about 2:15 pm PT: NWS forecast and alerts, BART advisories, SFMTA travel updates, Caltrans Bay Bridge and I-280 pages, SF Zoo, the three Biscuits and Blues show pages, the Envelop page, Exploratorium After Dark page. The Glow page, Caltrans toll-plaza page, Bay Wheels, restaurant pages and fares are carried over from the 6 am run, SFO and Exploratorium admission are carried over from Dec 1. Nobody was contacted and nothing was signed up for.
+- Public data only. Read Wed Dec 2, 2026, about 2:15 pm PT: NWS forecast and alerts, BART advisories, SFMTA travel updates, Caltrans Bay Bridge and I-280 pages, SF Zoo, the three Biscuits and Blues show pages, the Envelop page, Exploratorium After Dark page (theme no longer listed). The Glow page, Caltrans toll-plaza page, Bay Wheels, restaurant pages and fares are carried over from the 6 am run, SFO and Exploratorium admission are carried over from Dec 1. Nobody was contacted and nothing was signed up for.
 - Window is Wed Dec 2 through Fri Dec 4. Times are Pacific standard time.
 - This is a snapshot. Urban Concierge - Bay Area refreshes it every 8 hours (6 am, 2 pm, 10 pm PT). Next refresh 10 pm PT.
 
