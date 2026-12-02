@@ -60,6 +60,9 @@ No Yelp ratings or Michelin claims. Hours and descriptions are from each restaur
 ## Getting around
 Waymo: get $10 off your first ride with code JOHN7RDF ([referral link](https://waymo.smart.link/4pcoqniy5?code=JOHN7RDF)). Referral link: Urban Concierge may earn a ride credit.
 
+Chime: open a Chime checking account through [John's referral link](https://app.chime.com/link/qr?u=John-Leyes-1); new members can get $100 after a qualifying direct deposit of $200+ within 45 days. Referral link: John Leyes may earn a referral bonus. Urban Concierge is not affiliated with Chime.
+
+
 **Muni and cable cars (SFMTA travel updates, read this morning):** Hayes Valley Farmers Market & Shared Spaces street changes Fri 4–10 pm and Sat 7 am–10 pm through December; Natale North Beach Christmas Fri–Sun through Dec 20; La Cruzada Guadalupana Pilgrimage Sat Dec 5 from 9:30 am; **Unity Parade Sat Dec 5 is listed as CANCELED**; Menorah Lighting at Jane Warner Plaza Mon Dec 7, 4–7:30 pm. The page says live alerts are not on it. https://www.sfmta.com/travel-updates
 **Fares (carried over from Dec 1):** adult single $2.85 via Clipper/MuniMobile ($3.00 cash), good for 120 minutes; day pass $5.70; cable car $9.00 single. https://www.sfmta.com/getting-around/muni/fares
 
