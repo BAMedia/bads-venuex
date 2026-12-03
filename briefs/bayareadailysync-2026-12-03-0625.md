@@ -14,7 +14,7 @@
 
 **1) Glow at the Exploratorium, through Jan 24.** Pier 15, Embarcadero at Green St. Winter light-art exhibition. Page (read Dec 3) lists Tue–Sat 10 am–5 pm and Thursday 6–10 pm (Sunday noon–5 pm; closed Monday). Free with museum admission (admission price not shown); always free for members. https://www.exploratorium.edu/visit/calendar/glow
 
-**2) ZooLights, Thu Dec 3 and Fri Dec 4, 5:30–9 pm and 5:30–10 pm (Fri); Sat Dec 5 5:30–10 pm.** San Francisco Zoo, Sloat Blvd at the Great Highway. Over one million lights across 14 zones. Adult $30, child (2–11) $21 (members $3 off); last entry 8 pm Thu, 9 pm Fri/Sat; separate from daytime admission. Rain cancellations are decided 24 hours ahead (Thu rain forecast 99%, so check for a notice); ticket holders are notified and tickets work on other dates. https://www.sfzoo.org/zoolights/
+**2) ZooLights, Thu Dec 3 5:30–9 pm; Fri Dec 4 and Sat Dec 5 5:30–10 pm.** San Francisco Zoo, Sloat Blvd at the Great Highway. Over one million lights across 14 zones. Adult $30, child (2–11) $21 (members $3 off); last entry 8 pm Thu, 9 pm Fri/Sat; separate from daytime admission. Rain cancellations are decided 24 hours ahead (Thu rain forecast 99%, so check for a notice); ticket holders are notified and tickets work on other dates. https://www.sfzoo.org/zoolights/
 
 **3) Rudy Parris, Thu Dec 3, show 6:30 pm (doors 5:15).** Biscuits and Blues, 401 Mason St. Bakersfield-sound guitar and vocals; eight years on the Crystal Palace stage, Season 3 of The Voice. From $28.45 incl. fees. https://www.biscuitsandblues.com/find-a-show/20261203rudyparris
 
